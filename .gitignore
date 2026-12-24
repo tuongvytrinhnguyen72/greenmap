@@ -1,0 +1,24 @@
+# Vercel
+.vercel
+
+# Dependencies / build output (dự án hiện là HTML tĩnh tự chứa)
+node_modules/
+dist/
+build/
+
+# Môi trường và bí mật — không commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Hệ điều hành / trình soạn thảo
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Nhật ký và file tạm
+*.log
+*.tmp
